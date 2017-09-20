@@ -157,7 +157,7 @@ const Posts = ({isFetching, allPosts}) => (
 connect(state => state.posts)(Posts)
 ```
 
-###mapDispatchToProps
+### mapDispatchToProps
 normally you have to write ```dispatch(anActionCreator())``` . 
 with ```bindActionCreators``` you can do it also more easily like
 
