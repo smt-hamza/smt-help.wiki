@@ -62,7 +62,7 @@ const mapStateToProps = (state) => ({ appState: state });
 
 ### Reselect
 
-If you perform a lot of work, add reselect. This package will make sure your functions only get called once with the same parameters. It's a basicly caching for function calls.
+If you perform a lot of work, add reselect. This package will make sure your functions only get called once with the same parameters. It's a basically caching for function calls.
 
 ## mapDispatchToProps
 
