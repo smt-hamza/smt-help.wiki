@@ -12,7 +12,7 @@ const rateCourse = (rating) => ({ type: RATE_COURSE, rating: rating });
 ## Store
 
 In Redux you create the store by calling 'createStore' in your app entrypoint.
-You pass in the reducer in your 'createStore' fn.
+You pass in the reducer in your 'createStore' fuctionn.
 
 ```javascript
 let store = createStore(reducer);
@@ -83,8 +83,8 @@ Object.assign({}, state, { role: 'admin' });
 
 ### Why Immutability
 
-- **clarity**: when state is changed, we know exactly when and where it happened -> the reducer, in tradional apps state can be manipulated from many places which makes debuggin harder
-- **performance**: without Immutability redux would have to check the whole state to know if anything was updated, with immutability redux only has to check the memory reference of the old state vs new state. Are the the same, then nog changes have to be made. Are they different, state has changed, app needs to be updated.
+- **clarity**: when state is changed, we know exactly when and where it happened -> the reducer. In traditional apps state can be manipulated from many places which makes debugging harder
+- **performance**: without Immutability redux would have to check the whole state in order for it to know if something was updated, with immutability redux only has to check the memory reference of the old state vs new state. If they are the same, then no changes have to be made. Are they different, that means state has changed, and the app needs to be updated.
 - **amazing debugging**: 
   - time-travel debugging
   - undo / redo
