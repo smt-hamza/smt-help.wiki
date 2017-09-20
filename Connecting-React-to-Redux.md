@@ -122,3 +122,28 @@ this.props.actions.loadCourses();
 | Store | Send new state to all aware componennts |
 | React-Redux | Intelligently determines if react needs to update UI |
 | React | Applies state changes according to props passed down from store |
+
+## Insight into the connect method of react-redux
+
+Imagine you have a ```posts``` key in your App -> ```state.posts```
+
+```
+state.posts
+/*
+{
+ currentPostId: "",
+ isFetching: false,
+ allPosts: {}
+}
+*/
+```
+and a component ```Posts``` . 
+by default ```connect()(Posts)``` will make all state props available for the connected Component
+
+```javascript
+ const Posts = ({posts}) => {
+  <div>
+    {// access posts.isFetching, access posts.allPosts}
+  </div>
+ }
+```
