@@ -127,7 +127,7 @@ this.props.actions.loadCourses();
 
 Imagine you have a ```posts``` key in your App -> ```state.posts```
 
-```
+```javascript
 state.posts
 /*
 {
@@ -141,9 +141,39 @@ and a component ```Posts``` .
 by default ```connect()(Posts)``` will make all state props available for the connected Component
 
 ```javascript
- const Posts = ({posts}) => {
+ const Posts = ({posts}) => (
   <div>
-    {// access posts.isFetching, access posts.allPosts}
+    {/* access posts.isFetching, access posts.allPosts */}
   </div>
- }
+ )
+```
+Now when you map the state.posts to your component it gets a bit nicer
+```
+const Posts = ({isFetching, allPosts}) => (
+ <div>
+  {/*access isFetching, allPosts directly */}
+ </div> 
+)
+connect(state => state.posts)(Posts)
+```
+
+###mapDispatchToProps
+normally you have to write ```dispatch(anActionCreator())``` . 
+with ```bindActionCreators``` you can do it also more easily like
+
+```javascript
+connect(
+ state => state.posts,
+ dispatch => bindActionCreators({fetchPosts, deletePosts}, dispatch)
+)(Posts)
+```
+Now you can use it in your Component
+
+```javascript
+const Posts = ({isFetching, allPosts, fetchPosts, deletePosts}) => (
+ <div>
+  <button onClick={() => fetchPosts()}>fetch button </button>
+  {/*access isFetching, allPosts directly*/}
+ </div>
+)
 ```
