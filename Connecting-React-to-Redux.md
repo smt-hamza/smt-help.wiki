@@ -49,7 +49,7 @@ Benefits of connect:
 connect(**mapStateToProps**, mapDispatchToProps)
 
 - defines what part of the redux store you want to expose to your child component
-- when you define this function is subscribes to redux store's updates
+- when you define this function it subscribes to redux store's updates
 - each property you define will become a poperty on the component
 - in short: determines what poperties should be available in you component as props
 
