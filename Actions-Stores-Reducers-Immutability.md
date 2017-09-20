@@ -159,4 +159,4 @@ const myReducer = (state, action) => {
 ![Reducer = "Slice" of state](note_images/image1473410766823.png)
 
 _Straight from redux FAQ_:
-Write independent small reducer functions that are each responsible for update to a specific slice of state. We call this pattern "reducer composition". A give action could be handled by all, some, or none of them.
+Write independent small reducer functions that are each responsible for update to a specific slice of state. We call this pattern "reducer composition". A given action could be handled by all, some, or none of them.
