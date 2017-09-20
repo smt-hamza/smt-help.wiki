@@ -12,7 +12,7 @@ const rateCourse = (rating) => ({ type: RATE_COURSE, rating: rating });
 ## Store
 
 In Redux you create the store by calling 'createStore' in your app entrypoint.
-You pass in the reducer in you 'createStore' fn.
+You pass in the reducer in your 'createStore' fn.
 
 ```javascript
 let store = createStore(reducer);
