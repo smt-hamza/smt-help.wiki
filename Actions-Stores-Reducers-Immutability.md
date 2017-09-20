@@ -84,7 +84,7 @@ Object.assign({}, state, { role: 'admin' });
 ### Why Immutability
 
 - **clarity**: when state is changed, we know exactly when and where it happened -> the reducer. In traditional apps state can be manipulated from many places which makes debugging harder
-- **performance**: without Immutability redux would have to check the whole state in order for it to know if something was updated, with immutability redux only has to check the memory reference of the old state vs new state. If they are the same, then no changes have to be made. Are they different, that means state has changed, and the app needs to be updated.
+- **performance**: without Immutability redux would have to check the whole state in order for it to know if something was updated, with immutability redux only has to check the memory reference of the old state vs new state. If they are the same, then no changes have to be made. Are they different? That means the state has changed, and the app needs to be updated.
 - **amazing debugging**: 
   - time-travel debugging
   - undo / redo
